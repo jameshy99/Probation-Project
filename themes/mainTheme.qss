@@ -1,0 +1,19 @@
+QWidget {
+    background-color: #C1E5F5;
+    color: #000000
+}
+
+QLineEdit{
+    background-color: #156082;
+    color: #FFFFFF
+}
+
+QPushButton{
+    background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 white, stop: 1 grey);
+    border-style: solid;
+    border-color: #C1E5F5;
+    border-width: 20px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    border: 1px solid #444
+}
