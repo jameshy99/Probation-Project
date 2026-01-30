@@ -8,7 +8,7 @@ import sys
 
 class appController:
     """
-        Class that stores the pages in a dictionary so the active window can be changed
+        Class that stores the pages in a dictionary so the active window can be hanged
     """
     def __init__(self):
         self.currentWindow = None
